@@ -26,4 +26,4 @@ License
 This project is licensed under the MIT License.
 
 Contact
-For any inquiries or support, feel free to contact us at mkushmi3@gmail.com.
+For any inquiries or support, feel free to contact us at manojedu898@gmail.com.
